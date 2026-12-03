@@ -3,8 +3,8 @@
     .version = "1.92.9",
     .dependencies = .{
         .imgui = .{
-            .url = "git+https://github.com/ocornut/imgui#ec37f4e13682894ce2d93e80ca13281e2b5d2e50",
-            .hash = "N-V-__8AANMnfwAY-UYNu7yF5tr9fm52wvxoNABxgpzk25Kr",
+            .url = "git+https://github.com/ocornut/imgui#16e867d48a2e108a54df9947d2f88a8820a7df2d",
+            .hash = "N-V-__8AAJsmfwAoujVsHUqc8MMI1EqzSDXPnDzoF4wWUpRM",
         },
     },
     .minimum_zig_version = "0.17.0",
